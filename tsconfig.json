@@ -10,6 +10,7 @@
 		"noUnusedLocals": true,
 		"noUnusedParameters": true,
 		"module": "NodeNext",
+		"moduleDetection": "legacy",
 		"resolveJsonModule": true,
 		"verbatimModuleSyntax": true,
 		"newLine": "lf",

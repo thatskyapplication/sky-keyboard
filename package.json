@@ -2,7 +2,7 @@
 	"private": "true",
 	"type": "module",
 	"scripts": {
-		"build": "tsup",
+		"build": "tsc && cp manifest.json distribution/",
 		"format": "oxlint --fix . && oxfmt .",
 		"lint": "oxfmt --check . && oxlint .",
 		"lint:ci": "oxfmt --check . && oxlint --format=github .",
@@ -12,8 +12,7 @@
 		"oxfmt": "0.81.0",
 		"oxlint": "1.96.0",
 		"oxlint-tsgolint": "7.0.2009",
-		"tsup": "^8.5.0",
-		"typescript": "^6.0.3"
+		"typescript": "^7.0.2"
 	},
 	"devEngines": {
 		"packageManager": {
