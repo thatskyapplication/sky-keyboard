@@ -3,24 +3,27 @@
 	"type": "module",
 	"scripts": {
 		"build": "tsup",
-		"test": "tsc --noEmit",
-		"format": "biome check --write",
-		"lint": "biome check"
+		"format": "oxlint --fix . && oxfmt .",
+		"lint": "oxfmt --check . && oxlint .",
+		"lint:ci": "oxfmt --check . && oxlint --format=github .",
+		"test": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.2.0",
+		"oxfmt": "0.81.0",
+		"oxlint": "1.96.0",
+		"oxlint-tsgolint": "7.0.2009",
 		"tsup": "^8.5.0",
 		"typescript": "^6.0.3"
 	},
 	"devEngines": {
-		"runtime": {
-			"name": "node",
-			"version": ">=26",
-			"onFail": "error"
-		},
 		"packageManager": {
 			"name": "pnpm",
 			"version": "11.10.0",
+			"onFail": "error"
+		},
+		"runtime": {
+			"name": "node",
+			"version": ">=26",
 			"onFail": "error"
 		}
 	}
